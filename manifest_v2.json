@@ -1,0 +1,86 @@
+{
+  "item": {
+    "id": "979813159354",
+    "restype": "watchface",
+    "name": "登山赛车",
+    "description": "一款运行在手环与手表表盘上的横版登山赛车游戏 油门与刹车分置屏幕两侧 支持腾空后调整车身姿态\n\n内置 10 辆赛车 涵盖 17 号赛车赤隼 皮卡 疾风 GT 越野摩托 烈焰喷射等不同车型 每辆车配备原厂 冰蓝竞速 烈焰橙 3 套涂装 共 30 种外观 车库内点击车身即可切换\n\n提供风铃谷 赤岩峡 冰川湾 3 张地图 包含风车飞坡 峡谷吊桥 冰面与低矮隧道等不同地形\n\n车辆模拟重量与惯性 上坡需要提前加速 腾空落地角度影响行驶稳定性 翻车 撞击顶部与油量耗尽均会结束本局\n\n赛道沿途分布金币与油桶 拾取金币可解锁新车与升级部件 部分车型需同时满足最远里程条件方可购买\n\n改装分为引擎 轮胎 油箱三个方向 分别强化极速加速 抓地力与续航能力 每项均可逐级提升\n\n每张地图设有独立生涯挑战 完成里程 拾金 安全落地等目标可领取额外金币奖励\n\n金币 车辆 改装与最高纪录自动保存在本地 最远里程 单局拾金 最高时速 最长腾空时间持续记录 \n切换表盘后数据保留",
+    "preview": [
+      "media/登山赛车-Pro六屏.webp",
+      "media/登山赛车-胶囊六屏.webp",
+      "media/登山赛车-手表六屏.webp",
+      "media/Pro.png",
+      "media/胶囊.png",
+      "media/手表.png",
+      "media/01 小米手环10、11.png",
+      "media/05 小米手环8 Pro、9 Pro、10 Pro.png"
+    ],
+    "icon": "media/登山赛车-透明底.webp",
+    "cover": "media/登山赛车-宣传图.png",
+    "author": [
+      {
+        "name": "Keal",
+        "bindABAccount": true
+      }
+    ]
+  },
+  "links": [
+    {
+      "title": "前往官网",
+      "url": "https://kealnb.cc",
+      "icon": "globe"
+    }
+  ],
+  "downloads": {
+    "xmrw5": {
+      "version": "0.0.0",
+      "file_name": "downloads/红米手表5+2.8.bin",
+      "versionCode": 0
+    },
+    "xmrw5xring": {
+      "version": "0.0.0",
+      "file_name": "downloads/红米手表5+2.8.bin",
+      "versionCode": 0
+    },
+    "xmrw6": {
+      "version": "0.0.0",
+      "file_name": "downloads/红米手表5+2.8.bin",
+      "versionCode": 0
+    },
+    "xmb10": {
+      "version": "0.0.0",
+      "file_name": "downloads/小米手环10+2.8.bin",
+      "versionCode": 0
+    },
+    "xmb10nfc": {
+      "version": "0.0.0",
+      "file_name": "downloads/小米手环10+2.8.bin",
+      "versionCode": 0
+    },
+    "xmb10p": {
+      "version": "0.0.0",
+      "file_name": "downloads/小米手环10 Pro+2.8.bin",
+      "versionCode": 0
+    },
+    "xmb11": {
+      "version": "0.0.0",
+      "file_name": "downloads/小米手环10+2.8.bin",
+      "versionCode": 0
+    },
+    "xmb11nfc": {
+      "version": "0.0.0",
+      "file_name": "downloads/小米手环10+2.8.bin",
+      "versionCode": 0
+    },
+    "xmb9": {
+      "version": "0.0.0",
+      "file_name": "downloads/小米手环9+2.8.bin",
+      "versionCode": 0
+    },
+    "xmb9p": {
+      "version": "0.0.0",
+      "file_name": "downloads/小米手环9 Pro+2.8.bin",
+      "versionCode": 0
+    }
+  },
+  "ext": {}
+}
